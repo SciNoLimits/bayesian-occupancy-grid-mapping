@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'mapper_node = bayesian_occupancy_grid_mapping.mapper_node:main',
         ],
     },
 )
