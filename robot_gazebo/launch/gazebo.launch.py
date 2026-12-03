@@ -16,6 +16,8 @@ def generate_launch_description():
     controllers = PathJoinSubstitution([FindPackageShare("robot_gazebo"), "config", "controllers.yaml"])
     bridge_config = PathJoinSubstitution([FindPackageShare("robot_gazebo"), "config", "bridge.yaml"])
     gazebo_launch = PathJoinSubstitution([FindPackageShare("ros_gz_sim"), "launch", "gz_sim.launch.py"])
+    gui_config = PathJoinSubstitution([FindPackageShare("robot_gazebo"), "config", "sim_gui.config"])
+    
 
     description_resource_root = PathJoinSubstitution([
         FindPackageShare("robot_description"),
@@ -56,7 +58,9 @@ def generate_launch_description():
     )
     gazebo = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(gazebo_launch),
-        launch_arguments={"gz_args": ["-r -v 3 ", world]}.items(),
+        launch_arguments={
+            "gz_args": ["-r -v 3 ", world, " --gui-config ", gui_config]
+        }.items(),
     )
     spawn = Node(
         package="ros_gz_sim",
