@@ -104,7 +104,7 @@ bayesian-occupancy-grid-mapping/
 
 ## 📚 References
 
-- [Probabilistic Robotics by Thrun, Burgard, and Fox](https://probabilistic-robotics.org/)
+- [Probabilistic Robotics by Thrun, Burgard, and Fox](https://docs.ufpr.br/~danielsantos/ProbabilisticRobotics.pdf)
 - [ROS 2 Documentation](https://docs.ros.org/en/jazzy/index.html)
 - [TurtleBot3 Documentation](https://emanual.robotis.com/docs/en/platform/turtlebot3/overview/)
 
